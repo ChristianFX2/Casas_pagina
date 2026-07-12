@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Informacion de Vista</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="detail-header detail-hero">
+      <a class="back-link" href="index.html">Volver</a>
+      <div class="detail-hero-grid">
+        <div>
+          <p class="eyebrow">Detalle de informacion</p>
+          <h1 id="view-title">Vista</h1>
+          <p id="view-summary" class="intro"></p>
+        </div>
+        <div class="quick-summary">
+          <span id="summary-zone"></span>
+          <strong id="summary-capacity"></strong>
+          <small id="summary-type"></small>
+        </div>
+      </div>
+    </header>
+
+    <main class="detail-layout">
+      <section class="gallery-section" aria-labelledby="gallery-title">
+        <div class="gallery-heading">
+          <h2 id="gallery-title">Todas las fotos</h2>
+          <span id="gallery-count"></span>
+        </div>
+        <div id="gallery" class="gallery" aria-label="Galería completa del alojamiento"></div>
+      </section>
+
+      <section class="info-panel">
+        <h2>Ficha rapida</h2>
+        <p>
+          Datos consultados directamente en Airbnb para las fechas y huéspedes indicados.
+        </p>
+        <dl class="info-list">
+          <div>
+            <dt>Zona</dt>
+            <dd id="detail-zone"></dd>
+          </div>
+          <div>
+            <dt>Precio verificado</dt>
+            <dd id="detail-price"></dd>
+          </div>
+          <div>
+            <dt>Búsqueda</dt>
+            <dd id="detail-search"></dd>
+          </div>
+          <div>
+            <dt>Capacidad máxima</dt>
+            <dd id="detail-capacity"></dd>
+          </div>
+          <div>
+            <dt>Estado</dt>
+            <dd id="detail-status"></dd>
+          </div>
+          <div>
+            <dt>Consulta realizada</dt>
+            <dd id="detail-verified-at"></dd>
+          </div>
+        </dl>
+        <p id="detail-alert" class="alert-text"></p>
+        <a id="detail-link" class="button detail-button" href="#" target="_blank" rel="noopener">Ver fotos y contactar</a>
+      </section>
+    </main>
+
+    <script src="gallery-data.js"></script>
+    <script src="data.js"></script>
+    <script src="vista.js"></script>
+  </body>
+</html>
